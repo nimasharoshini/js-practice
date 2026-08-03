@@ -1,4 +1,7 @@
-// Lesson 1: Code Examples
+// ==========================================
+// JavaScript Basics: Core Concepts & Practice
+// ==========================================
+
 alert("hello");
 alert("Good job!");
 
@@ -6,8 +9,6 @@ alert("Good job!");
 10 - 3;
 
 document.body.innerHTML = "hello";
-
-// Lesson 1: Exercise Solutions
 
 // a. Display 'Good morning!' in a popup
 alert("Good morning!");
